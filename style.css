@@ -55,3 +55,25 @@ justify-content: space-around;
     color: white;
     text-align: center;
 }
+
+
+/* meet the speakers section   */
+
+.speaker-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.speaker-card{
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+}
+.speaker-card img{
+    width: 100%;
+}
+
+.card-content{
+    padding: 20px;
+
+}
