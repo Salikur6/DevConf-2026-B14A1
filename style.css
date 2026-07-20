@@ -77,3 +77,30 @@ justify-content: space-around;
     padding: 20px;
 
 }
+
+
+
+
+
+
+
+/* secure your spot section ---------- */
+
+.card-container{
+    padding: 0 45px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax( 280px,1fr));
+    gap: 24px;
+}
+
+
+.spot-list li::marker{
+    color: #2563EB;
+}
+
+.card{
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 40px;
+}
