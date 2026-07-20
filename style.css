@@ -1,11 +1,16 @@
 body{
-    padding: 0 5% 0 5%;
+margin: 0;
 }
 /* nav  */
 
+header{
+        padding: 0 5% 0 5%;
+
+}
 nav{
     padding: 20px;
     display: flex;
+    flex-wrap: wrap;
 justify-content: space-around;
 }
 
@@ -16,7 +21,7 @@ justify-content: space-around;
 
 .nav-ul li{
     list-style: none;
-    padding: 0 15px;
+    padding: 5px 15px;
     font-size: 18px;
 }
 .nav-ul li a{
@@ -33,4 +38,20 @@ justify-content: space-around;
     cursor: pointer;
     font-size: 18px;
     border-radius: 10px;
+}
+
+
+/* banner section  */
+
+.banner{
+    /* height: 100vh; */
+    /* background-color: black; */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./assets/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.banner div{
+    color: white;
+    text-align: center;
 }
